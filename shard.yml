@@ -1,0 +1,10 @@
+name: ara5102
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Platform Games Chronicler — platform games chronicler with timeline, milestones, notes and retrospective (ARA 5102, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5102:
+    main: src/main.cr
